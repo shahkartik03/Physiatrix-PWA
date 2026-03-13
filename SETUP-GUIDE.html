@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Feed Setup Guide - Physeo Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 36px;
+        }
+        h2 {
+            color: #764ba2;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 24px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #667eea;
+            border-radius: 5px;
+        }
+        .step-number {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        code {
+            background: #e9ecef;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #d63384;
+        }
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 20px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+        }
+        .alert {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .success {
+            background: #d4edda;
+            border: 1px solid #28a745;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+        }
+        .checklist {
+            list-style: none;
+            margin-left: 0;
+        }
+        .checklist li:before {
+            content: "✓ ";
+            color: #28a745;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏥 Physeo Website - Setup Guide</h1>
+        <p><strong>Welcome!</strong> This guide will help you set up your physiotherapy website quickly and easily.</p>
+
+        <div class="alert">
+            <strong>⚠️ Important:</strong> This is a template website. All content, images, and contact information need to be customized for your clinic before publishing.
+        </div>
+
+        <h2>📋 Quick Start Checklist</h2>
+        <ul class="checklist">
+            <li>Download/extract all website files</li>
+            <li>Add your images to the images folder</li>
+            <li>Update contact information</li>
+            <li>Customize colors and branding</li>
+            <li>Update service descriptions</li>
+            <li>Test on different devices</li>
+            <li>Upload to web hosting</li>
+        </ul>
+
+        <h2>🚀 Step-by-Step Setup</h2>
+
+        <div class="step">
+            <h3><span class="step-number">1</span>File Organization</h3>
+            <p>Make sure all files are in the correct folders:</p>
+            <div class="code-block">
+physeo-website/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+│   └── (your images here)
+└── README.md
+            </div>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">2</span>Add Your Images</h3>
+            <p>The website needs the following images in the <code>images/</code> folder:</p>
+            <ul>
+                <li>hero-image.jpg</li>
+                <li>hand-therapy.jpg, shoulder-therapy.jpg, pain-relief.jpg</li>
+                <li>neck-wellness.jpg, nerve-relief.jpg, strength-rebuild.jpg</li>
+                <li>advanced-therapy.jpg, manual-therapy.jpg, strength-recovery.jpg, back-pain.jpg</li>
+                <li>process-1.jpg, process-2.jpg</li>
+                <li>contact-image.jpg, newsletter.jpg</li>
+                <li>gallery-1.jpg through gallery-6.jpg</li>
+            </ul>
+            <p>See <code>images/IMAGE-GUIDE.md</code> for detailed specifications and sources.</p>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">3</span>Update Contact Information</h3>
+            <p>Open <code>index.html</code> and search for these placeholder values to replace:</p>
+            <ul>
+                <li><code>support@example.com</code> → Your email</li>
+                <li><code>+00 123456789</code> → Your phone number</li>
+                <li><code>6935 Todds Lane San Antonio, TX 98336</code> → Your address</li>
+                <li><code>9Am To 10Pm</code> → Your working hours</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">4</span>Customize Branding</h3>
+            <p>Replace "Physeo Site" with your clinic name throughout <code>index.html</code></p>
+            <p>To change colors, edit the CSS variables in <code>css/style.css</code>:</p>
+            <div class="code-block">
+:root {
+    --primary-color: #1a5f7a;    /* Main color */
+    --secondary-color: #57c5b6;  /* Secondary color */
+    --accent-color: #159895;     /* Buttons, links */
+    --dark-color: #0a2647;       /* Dark text/backgrounds */
+    --light-color: #f6f6f6;      /* Light backgrounds */
+}
+            </div>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">5</span>Update Services</h3>
+            <p>Modify the service descriptions in <code>index.html</code> to match your actual offerings. Search for:</p>
+            <ul>
+                <li>Service card titles and descriptions</li>
+                <li>Detailed service content</li>
+                <li>Footer service links</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">6</span>Customize Pricing</h3>
+            <p>Edit pricing plans in <code>js/script.js</code>. Find the <code>pricingData</code> object and update:</p>
+            <ul>
+                <li>Plan names</li>
+                <li>Prices</li>
+                <li>Features list</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">7</span>Social Media Links</h3>
+            <p>Update social media URLs in both the top bar and footer. Replace <code>#</code> with your actual profile URLs:</p>
+            <ul>
+                <li>Facebook</li>
+                <li>Instagram</li>
+                <li>YouTube</li>
+                <li>LinkedIn</li>
+                <li>Telegram</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">8</span>Test Locally</h3>
+            <p>Open <code>index.html</code> in your web browser to test:</p>
+            <ul>
+                <li>All images load correctly</li>
+                <li>Links work properly</li>
+                <li>Forms function as expected</li>
+                <li>Mobile menu works on small screens</li>
+                <li>Responsive design on different screen sizes</li>
+            </ul>
+        </div>
+
+        <h2>🌐 Publishing Your Website</h2>
+
+        <h3>Option 1: Web Hosting Services</h3>
+        <p>Upload files to hosting providers like:</p>
+        <ul>
+            <li>Bluehost</li>
+            <li>HostGator</li>
+            <li>SiteGround</li>
+            <li>GoDaddy</li>
+        </ul>
+
+        <h3>Option 2: Free Hosting (for testing)</h3>
+        <ul>
+            <li>GitHub Pages</li>
+            <li>Netlify</li>
+            <li>Vercel</li>
+        </ul>
+
+        <h2>📱 Testing Checklist</h2>
+        <ul class="checklist">
+            <li>Desktop browsers (Chrome, Firefox, Safari, Edge)</li>
+            <li>Mobile phones (iOS and Android)</li>
+            <li>Tablets</li>
+            <li>All navigation links work</li>
+            <li>Forms submit properly</li>
+            <li>Images load quickly</li>
+            <li>Page loads in under 3 seconds</li>
+        </ul>
+
+        <h2>📸 Instagram Feed Setup (NEW!)</h2>
+        
+        <div class="alert">
+            <strong>🎯 Current Status:</strong> Your Instagram gallery is now set up to link to your Instagram profile (<code>@physiatrixphysiotherapyclinic</code>). Follow the steps below to display live Instagram posts!
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">1</span>Choose Your Instagram Integration Method</h3>
+            
+            <h4>Option A: SnapWidget (Recommended - Easy & Free)</h4>
+            <ol>
+                <li>Visit <a href="https://snapwidget.com/" target="_blank" style="color: #667eea;">SnapWidget.com</a></li>
+                <li>Click "Create Free Widget"</li>
+                <li>Choose "Instagram" and select "Grid Layout"</li>
+                <li>Connect your Instagram account</li>
+                <li>Customize settings:
+                    <ul>
+                        <li>Number of photos: 6</li>
+                        <li>Layout: Grid</li>
+                        <li>Photo spacing: 0px</li>
+                        <li>Responsive: Yes</li>
+                    </ul>
+                </li>
+                <li>Copy the generated embed code</li>
+                <li>Open <code>index.html</code> and find the Instagram Gallery section (around line 365)</li>
+                <li>Replace the <code>&lt;div class="gallery-grid" id="instagramFeed"&gt;</code> section with the SnapWidget embed code</li>
+            </ol>
+
+            <h4>Option B: EmbedSocial (Professional)</h4>
+            <ol>
+                <li>Visit <a href="https://embedsocial.com/" target="_blank" style="color: #667eea;">EmbedSocial.com</a></li>
+                <li>Sign up for free trial</li>
+                <li>Create "Instagram Feed" widget</li>
+                <li>Choose Grid layout and customize</li>
+                <li>Copy embed code and paste in your website</li>
+            </ol>
+
+            <h4>Option C: Curator.io</h4>
+            <ol>
+                <li>Visit <a href="https://curator.io/" target="_blank" style="color: #667eea;">Curator.io</a></li>
+                <li>Create free account</li>
+                <li>Add Instagram source</li>
+                <li>Design your feed widget</li>
+                <li>Copy HTML embed code</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">2</span>Instagram Graph API (Advanced - Full Control)</h3>
+            <p>For developers who want complete control:</p>
+            <ol>
+                <li>Create a Facebook Developer account</li>
+                <li>Create a new app</li>
+                <li>Add Instagram Basic Display product</li>
+                <li>Generate access token</li>
+                <li>Update the JavaScript in <code>js/script.js</code></li>
+            </ol>
+            <p><strong>Sample Code for Instagram API:</strong></p>
+            <div class="code-block">
+// Instagram Feed with Access Token
+const accessToken = 'YOUR_ACCESS_TOKEN';
+const userId = 'YOUR_USER_ID';
+const limit = 6;
+
+fetch(`https://graph.instagram.com/me/media?fields=id,caption,media_url,permalink&access_token=${accessToken}&limit=${limit}`)
+    .then(response => response.json())
+    .then(data => {
+        const feed = document.getElementById('instagramFeed');
+        feed.innerHTML = data.data.map(post => `
+            &lt;a href="${post.permalink}" target="_blank" class="gallery-item"&gt;
+                &lt;img src="${post.media_url}" alt="${post.caption || 'Instagram post'}"&gt;
+                &lt;div class="gallery-overlay"&gt;
+                    &lt;i class="fab fa-instagram"&gt;&lt;/i&gt;
+                &lt;/div&gt;
+            &lt;/a&gt;
+        `).join('');
+    });
+            </div>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">3</span>Update Placeholder Images</h3>
+            <p>Until you set up live Instagram feed, update the placeholder images:</p>
+            <ol>
+                <li>Take 6 screenshots from your Instagram posts</li>
+                <li>Save them as <code>gallery-1.jpg</code> through <code>gallery-6.jpg</code></li>
+                <li>Place them in the <code>images/</code> folder</li>
+                <li>The gallery will automatically display them</li>
+            </ol>
+        </div>
+
+        <div class="success">
+            <strong>✅ Instagram Integration Complete!</strong> Your gallery now links to your Instagram profile and will display your content beautifully!
+        </div>
+
+        <h2>🎨 Advanced Customization</h2>
+        
+        <h3>Adding Your Logo</h3>
+        <p>Replace the text logo in the navigation with an image:</p>
+        <div class="code-block">
+&lt;div class="logo"&gt;
+    &lt;img src="images/your-logo.png" alt="Your Clinic Name"&gt;
+&lt;/div&gt;
+        </div>
+
+        <h3>Adding Google Maps</h3>
+        <p>You can embed a Google Map in the contact section for your clinic location.</p>
+
+        <h3>Setting up Email Forms</h3>
+        <p>For working contact forms, consider services like:</p>
+        <ul>
+            <li>Formspree</li>
+            <li>EmailJS</li>
+            <li>Web3Forms</li>
+        </ul>
+
+        <div class="success">
+            <strong>✅ You're All Set!</strong> Once you've completed these steps, your physiotherapy website will be ready to go live!
+        </div>
+
+        <h2>🆘 Need Help?</h2>
+        <p>Common issues and solutions:</p>
+        
+        <h3>Images not showing?</h3>
+        <ul>
+            <li>Check file names match exactly (case-sensitive)</li>
+            <li>Ensure images are in the correct folder</li>
+            <li>Verify image file extensions (.jpg, .png)</li>
+        </ul>
+
+        <h3>Styling looks broken?</h3>
+        <ul>
+            <li>Verify CSS file is in <code>css/</code> folder</li>
+            <li>Check the link in index.html is correct</li>
+            <li>Clear browser cache and refresh</li>
+        </ul>
+
+        <h3>Interactive features not working?</h3>
+        <ul>
+            <li>Ensure JavaScript file is in <code>js/</code> folder</li>
+            <li>Check browser console for errors (F12)</li>
+            <li>Verify the script tag at bottom of HTML is correct</li>
+        </ul>
+
+        <h2>📚 Additional Resources</h2>
+        <ul>
+            <li>W3Schools - HTML, CSS, JavaScript tutorials</li>
+            <li>MDN Web Docs - Comprehensive web development documentation</li>
+            <li>Google PageSpeed Insights - Test website performance</li>
+            <li>Responsive Design Checker - Test on various devices</li>
+        </ul>
+
+        <center>
+            <a href="index.html" class="btn">View Your Website →</a>
+        </center>
+
+        <hr style="margin: 40px 0; border: none; border-top: 1px solid #ddd;">
+        
+        <p style="text-align: center; color: #666; font-size: 14px;">
+            <strong>Physeo Template</strong> - Modern Physiotherapy Website<br>
+            © 2025 - Customize and make it your own!
+        </p>
+    </div>
+</body>
+</html>
